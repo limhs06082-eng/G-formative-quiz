@@ -1,0 +1,65 @@
+import { QuizSet } from '../types/quiz';
+
+export const SAMPLE_QUIZ_SET: QuizSet = {
+  id: 'sample-quiz-set-01',
+  title: '샘플 퀴즈 (초·중등 형성평가 예시)',
+  description: '다양한 문제 유형(객관식, OX, 단답형)을 미리 체험해 볼 수 있는 샘플 퀴즈 세트입니다.',
+  shuffleQuestions: false,
+  defaultTimeLimit: 30,
+  createdAt: new Date().toISOString(),
+  updatedAt: new Date().toISOString(),
+  questions: [
+    {
+      id: 'q1',
+      type: 'multiple_choice',
+      text: '다음 중 태양계에서 가장 큰 행성은 무엇일까요?',
+      options: [
+        { id: 'opt1', text: '지구' },
+        { id: 'opt2', text: '목성' },
+        { id: 'opt3', text: '토성' },
+        { id: 'opt4', text: '화성' },
+      ],
+      correctAnswer: 'opt2',
+      explanation: '목성은 태양계에서 가장 큰 행성으로, 질량이 다른 모든 행성을 합친 것보다 약 2.5배 큽니다.',
+      timeLimit: 30,
+    },
+    {
+      id: 'q2',
+      type: 'ox',
+      text: '식물이 빛을 받아 양분을 만드는 과정을 광합성이라고 한다.',
+      correctAnswer: 'O',
+      explanation: '광합성은 식물이 태양의 빛 에너지를 이용하여 이산화탄소와 물로부터 유기물(지방, 당류)을 합성하는 작용입니다.',
+      timeLimit: 20,
+    },
+    {
+      id: 'q3',
+      type: 'short_answer',
+      text: '대한민국의 수도는 어디일까요?',
+      correctAnswer: '서울 ( 또는 서울특별시 )',
+      explanation: '대한민국의 수도는 서울특별시입니다.',
+      timeLimit: 20,
+    },
+    {
+      id: 'q4',
+      type: 'multiple_choice',
+      text: '다음 중 세종대왕이 창제한 우리나라의 고유 글자는 무엇인가요?',
+      options: [
+        { id: 'q4_opt1', text: '훈민정음 (한글)' },
+        { id: 'q4_opt2', text: '이두' },
+        { id: 'q4_opt3', text: '향찰' },
+        { id: 'q4_opt4', text: '한자' },
+      ],
+      correctAnswer: 'q4_opt1',
+      explanation: '세종대왕은 1443년 백성들을 위해 쉽고 과학적인 글자인 훈민정음(한글)을 창제하셨습니다.',
+      timeLimit: 30,
+    },
+    {
+      id: 'q5',
+      type: 'ox',
+      text: '물은 섭씨 0도에서 끓는다.',
+      correctAnswer: 'X',
+      explanation: '물은 1기압 상태에서 섭씨 100도에서 끓고, 0도에서 얼기 시작합니다.',
+      timeLimit: 15,
+    },
+  ],
+};

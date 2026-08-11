@@ -1,0 +1,6 @@
+{
+  "name": "형성평가·퀴즈 진행판",
+  "description": "초·중·고 교사를 위한 수업용 형성평가 및 퀴즈 진행 웹앱",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

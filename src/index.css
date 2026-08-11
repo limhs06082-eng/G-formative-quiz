@@ -1,0 +1,7 @@
+@import "tailwindcss";
+
+@layer utilities {
+  .font-serif {
+    font-family: Georgia, 'Noto Serif KR', 'Playfair Display', serif;
+  }
+}
